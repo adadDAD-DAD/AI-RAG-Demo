@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+models/
+.cache/
+*.log
+
+.env
+.DS_Store
+
+*.bak
